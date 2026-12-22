@@ -5,7 +5,7 @@ public sealed class AuthOptions
 {
     public JwtOptions Jwt { get; set; } = new();
     public int RefreshTokenDays { get; set; } = 30;
-    public int InvitationDays { get; set; } = 7;
+    public int InvitationDays { get; set; } = 3;
     /// <summary>Dùng lại refresh token vừa bị thay thế trong khoảng này bị coi là hai tab chạy đua, không phải trộm token.</summary>
     public int RefreshGraceSeconds { get; set; } = 10;
     public int MinPasswordLength { get; set; } = 8;
