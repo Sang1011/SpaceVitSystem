@@ -8,3 +8,16 @@ docs
 samples
 results
 *.md
+.venv-*
+venv
+.env.*
+!.env.example
+**/*.pyc
+**/*.pyo
+.git
+.gitignore
+*.zip
+secrets.json
+*.pem
+*.key
+*.pfx

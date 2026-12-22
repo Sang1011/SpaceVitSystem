@@ -12,7 +12,7 @@ ENV PATH=/opt/venv/bin:$PATH
 
 WORKDIR /srv
 COPY requirements.txt .
-RUN pip install -r requirements.txt
+RUN pip install --timeout 120 --retries 10 -r requirements.txt
 COPY app ./app
 COPY scripts ./scripts
 

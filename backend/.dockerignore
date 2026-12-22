@@ -1,2 +1,14 @@
 **/bin
 **/obj
+
+.git
+.gitignore
+**/.vs
+**/.env
+**/.env.*
+!**/.env.example
+**/secrets.json
+**/*.pfx
+**/*.pem
+**/*.key
+**/TestResults
